@@ -27,7 +27,7 @@
 ---
 
 ### 🏅 Competitions
-- **Dashcam Video-Based Intentional Accident Analysis AI Competition** | 10th Place | DACON (MOIS & NIA) | 2026
+- **Dashcam Video-Based Intentional Accident Analysis AI Competition** | 10th Place 🥉 | DACON (MOIS & NIA) | 2026
   - *Developed a computer vision model for analyzing dashcam videos: detecting re-recorded footage and analyzing key accident situations and vehicle movements. Evaluated through code submission.*
 - **2025 Dongwon x KAIST AI Competition** | 35th Place | 2025
   - *Solved future sales & demographics prediction problems using LLM and Generative AI at KAIST Kim Jaechul Graduate School of AI.*
